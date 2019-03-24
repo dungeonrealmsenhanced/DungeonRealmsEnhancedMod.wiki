@@ -1,6 +1,6 @@
 
-[Release](https://minecraft.curseforge.com/projects/dungeonrealms-enhanced)
+**Download Release:** [here](https://minecraft.curseforge.com/projects/dungeonrealms-enhanced)
 
-[Beta](https://github.com/dungeonrealmsenhanced/DungeonRealmsEnhancedMod/releases)
+**Download Beta:** [here](https://github.com/dungeonrealmsenhanced/DungeonRealmsEnhancedMod/releases)
 
 _Downloadable using the twitch/curseforge client_
